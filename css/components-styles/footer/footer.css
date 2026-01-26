@@ -5,6 +5,9 @@
 }
 .footer-container {
 	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
 }
 
 .social-media_links {
@@ -44,8 +47,8 @@
 
 .footer-about_container {
 	display: flex;
-	flex-direction: row;
-	column-gap: 130px;
+	flex-wrap: wrap;
+	gap: 60px 130px;
 }
 
 .footer-about_title {
@@ -89,8 +92,6 @@
 	color: #94a3b8;
 	gap: 5px;
 }
-
-
 
 .footer-copyright_heart {
 	padding: 5px;
